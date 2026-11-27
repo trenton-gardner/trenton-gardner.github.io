@@ -56,6 +56,8 @@
   .photos { display: grid; gap: 12px; margin: 26px 0 0; }
   .photos.two { grid-template-columns: 1fr 1fr; }
 
+  .shot { border-radius: 6px; border: 1px solid var(--line); height: auto; }
+
   /* Empty image frame: remove once you add the real <img> */
   .frame {
     aspect-ratio: 16 / 10; border-radius: 6px; overflow: hidden;
@@ -140,10 +142,10 @@
       <h3>Machined clock</h3>
       <div class="where">Manufacturing Processes · Spring 2026</div>
       <p>
-        Before this class I'd never used anything in a shop beyond power tools. This was a solo project in aluminum, brass, and steel, all on a manual mill and lathe, graded on tolerances and appearance. I put a ton of effort into getting every part right, and it's still on display at my place because the assembly came out clean.
+        Before this class I'd never used anything in a shop beyond power tools. This was a solo project in aluminum, brass, steel, and acrylic, all on a manual mill and lathe, graded on tolerances and appearance. I put a ton of effort into getting every part right, and it's still on display at my place because the assembly came out clean.
       </p>
       <div class="photos">
-        <div class="frame"><!-- <img src="img/clock.jpg" alt=""> -->clock.jpg</div>
+        <img class="shot" src="img/clock.jpg" alt="Machined clock assembly in aluminum, brass, and steel" loading="lazy">
       </div>
     </article>
 
@@ -151,10 +153,10 @@
       <h3>The physics of a climbing dyno</h3>
       <div class="where">Dynamics · Spring 2026</div>
       <p>
-        I've always said climbing is all in the hips, but I couldn't have told you why. So for my dynamics project I filmed myself doing a dyno, modeled my body as two rigid links, and used inverse dynamics to work out the foot forces and hip torque. The model's predicted angular velocity after the catch agreed with the video within 3%, and now I actually understand what my hips are doing.
+        I've always said climbing is all in the hips, but I couldn't have told you why. So for my dynamics project I filmed myself doing a dyno, modeled my body as two rigid links, and used inverse dynamics to work out the foot forces and hip torque. The model's predicted angular velocity after the catch agreed with the video to within 3.3%, and now I actually understand what my hips are doing.
       </p>
       <div class="photos">
-        <div class="frame"><!-- <img src="img/dyno.jpg" alt=""> -->dyno.jpg</div>
+        <img class="shot" src="img/dyno.jpg" alt="Video tracking of the dyno with model results table" loading="lazy">
       </div>
     </article>
   </section>
@@ -163,7 +165,7 @@
   <!-- ============ ALPINE CLUB ============ -->
   <section id="alpine" class="alpine">
     <h2>CSU Alpine Club</h2>
-    <div class="frame"><!-- <img src="img/alpine-group.jpg" alt="CSU Alpine Club group photo"> -->alpine-group.jpg</div>
+    <img class="shot" src="img/alpine-group.jpg" alt="CSU Alpine Club group photo" loading="lazy" style="margin-bottom:26px">
     <p>
       I've been an officer in the Alpine Club since my freshman year, and it's where I really connected with climbing
       and the people I climb with. I plan and lead trips, some with up to 30 people, and make the go/no-go calls.
