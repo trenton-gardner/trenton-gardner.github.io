@@ -31,12 +31,12 @@
   .page { max-width: 760px; margin: 0 auto; padding: 0 24px; }
 
   /* Intro */
-  .intro { padding: 110px 0 80px; display: flex; gap: 36px; align-items: flex-start; }
+  .intro { padding: 110px 0 80px; display: flex; gap: 36px; align-items: stretch; }
   .headshot {
-    flex: 0 0 132px; height: 132px; border-radius: 50%; overflow: hidden;
+    flex: 0 0 200px; min-height: 240px; border-radius: 8px; overflow: hidden;
     background: var(--surface); border: 1px solid var(--line);
   }
-  .headshot img { height: 100%; object-fit: cover; }
+  .headshot img { width: 100%; height: 100%; object-fit: cover; }
   .intro h1 { font-size: 40px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 18px; }
   .intro p { color: var(--muted); margin-bottom: 14px; }
   .intro p strong { color: var(--text); font-weight: 500; }
@@ -75,7 +75,7 @@
   @media (max-width: 640px) {
     body { font-size: 17px; }
     .intro { flex-direction: column; padding-top: 72px; gap: 24px; }
-    .headshot { flex-basis: auto; width: 104px; height: 104px; }
+    .headshot { flex: none; width: 100%; max-width: 280px; aspect-ratio: 4 / 5; min-height: 0; }
     .intro h1 { font-size: 34px; }
     .photos.two { grid-template-columns: 1fr; }
   }
@@ -93,9 +93,11 @@
       <h1>Trenton Gardner</h1>
       <p>
         I grew up in Houston, where living through floods showed me how much depends on infrastructure nobody
-        thinks about until it fails. That's the kind of engineering I want to do long term, on the manufacturing side.
-        While studying mechanical engineering at Colorado State, I've found I'm happiest between the CAD model and
-        the shop floor. Most weekends I'm climbing or skiing on the Colorado Front Range.
+        thinks about until it fails. That's the kind of engineering I want to do.
+      </p>
+      <p>
+        I'm a mechanical engineering student at Colorado State, and I'm happiest between the CAD model and the
+        shop floor. Most weekends I'm climbing or skiing on the Front Range.
       </p>
       <div class="links">
         <a href="mailto:trenton.gardner7@gmail.com">Email</a>
@@ -113,10 +115,7 @@
       <h3>Lapping fixture for trunnion balls</h3>
       <div class="where">ValvTechnologies · Summer 2026</div>
       <p>
-        Trunnion-mounted ball valves couldn't go on the autolapper because the geometry got in the way, so the seats
-        were lapped by hand, literally moving the seat back and forth over the ball. I designed a fixture that clamps
-        the ball by its outside diameter, which clears that interference and lets it lap a full 360° on the machine.
-        Design engineering approved it, and it's projected to cut lapping labor on small bores by about half.
+        Trunnion-mounted ball valves couldn't go on the autolapper because the geometry got in the way, so the seats were lapped by hand by moving the seat back and forth over the ball. I designed a fixture that clamps the ball by its outside diameter, which clears that interference and lets it lap a full 360° on the machine. Design engineering approved it, and it's projected to cut lapping labor on small bores by about half.
       </p>
       <div class="photos two">
         <div class="frame"><!-- <img src="img/lapping-1.jpg" alt=""> -->lapping-1.jpg</div>
@@ -128,10 +127,7 @@
       <h3>Servo-actuated valves for a rocket engine test stand</h3>
       <div class="where">CSU Chemical Energy Conversion Lab · Fall 2026</div>
       <p>
-        At my internship I was around industrial electric actuators. At CSU's combustion lab we're opening and closing
-        2,000 psi ball valves with hobby servos, breadboards, and housings I 3D print. Taking the time to build and
-        troubleshoot our own actuators has taught me way more than bolting on a catalog part would have.
-        And it's pretty cool that parts this simple are what let a real research rocket engine run.
+        At my internship I was around industrial valve actuators. At CSU's combustion lab we're opening and closing 2,000 psi ball valves with servo motors, control boards, and 3D printed housings. Taking the time to build and troubleshoot our own actuators has taught me way more than buying an off-the-shelf actuator would have. I think it's pretty cool that servos and a few circuit boards are what let a real research rocket engine run.
       </p>
       <div class="photos two">
         <div class="frame"><!-- <img src="img/valve-1.jpg" alt=""> -->valve-1.jpg</div>
@@ -143,9 +139,7 @@
       <h3>Machined clock</h3>
       <div class="where">Manufacturing Processes · Spring 2026</div>
       <p>
-        Before this class I'd never used anything in a shop beyond power tools. This was a solo project in aluminum,
-        brass, and steel, all on a manual mill and lathe, and it was graded hard. I put a ton of effort into getting
-        every part right, and it's still on display at my place because the metal came out looking great.
+        Before this class I'd never used anything in a shop beyond power tools. This was a solo project in aluminum, brass, and steel, all on a manual mill and lathe, graded on tolerances and appearance. I put a ton of effort into getting every part right, and it's still on display at my place because the assembly came out clean.
       </p>
       <div class="photos">
         <div class="frame"><!-- <img src="img/clock.jpg" alt=""> -->clock.jpg</div>
@@ -156,10 +150,7 @@
       <h3>The physics of a climbing dyno</h3>
       <div class="where">Dynamics · Spring 2026</div>
       <p>
-        I've always said climbing is all in the hips, but I couldn't have told you why. So for my dynamics project
-        I modeled a dyno as two linked rigid bodies, filmed the move, and used inverse dynamics to work out the foot
-        reaction forces and hip torque. The model lined up with the motion capture within 3%, and now I actually
-        understand what my hips are doing.
+        I've always said climbing is all in the hips, but I couldn't have told you why. So for my dynamics project I filmed myself doing a dyno, modeled my body as two rigid links, and used inverse dynamics to work out the foot forces and hip torque. The model's predicted angular velocity after the catch agreed with the video within 3%, and now I actually understand what my hips are doing.
       </p>
       <div class="photos">
         <div class="frame"><!-- <img src="img/dyno.jpg" alt=""> -->dyno.jpg</div>
@@ -173,17 +164,16 @@
     <h2>CSU Alpine Club</h2>
     <div class="frame"><!-- <img src="img/alpine-group.jpg" alt="CSU Alpine Club group photo"> -->alpine-group.jpg</div>
     <p>
-      The Alpine Club has been there for me since freshman year. It's where I really connected with climbing and
-      the people I climb with. As vice president since January 2025, I plan and lead our multi-day trips: 20+ so far,
-      some with up to 30 people, and I handle the planning and the go/no-go calls. The logistics are a headache,
-      but when everyone comes home having had a great time, it's completely worth it.
+      I've been an officer in the Alpine Club since my freshman year, and it's where I really connected with climbing
+      and the people I climb with. I plan and lead trips, some with up to 30 people, and make the go/no-go calls.
+      The logistics get complicated, but when everyone comes home having had a great time, it's completely worth it.
     </p>
   </section>
 
   <!-- ============ CONTACT ============ -->
   <section id="contact" class="contact">
     <h2>Contact</h2>
-    <p>I'm looking for a 2027 internship or co-op.</p>
+    <p>I'm looking for a 2027 internship or co-op, ideally on the Front Range.</p>
     <p>
       <a href="mailto:trenton.gardner7@gmail.com">trenton.gardner7@gmail.com</a> ·
       <a href="https://www.linkedin.com/in/trentongardner/" target="_blank" rel="noopener">LinkedIn</a> ·
