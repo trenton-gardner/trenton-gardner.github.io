@@ -64,13 +64,6 @@
   }
   .frame img { height: 100%; object-fit: cover; }
 
-  /* Experience */
-  .job { display: grid; grid-template-columns: 1fr auto; gap: 4px 20px; margin-bottom: 26px; }
-  .job:last-child { margin-bottom: 0; }
-  .job b { font-weight: 600; }
-  .job .date { color: var(--muted); font-size: 15px; text-align: right; }
-  .job .what { grid-column: 1 / -1; color: var(--muted); font-size: 16px; }
-
   /* Alpine */
   .alpine .frame { aspect-ratio: 3 / 2; margin-bottom: 26px; }
   .alpine p { color: #cdd5df; margin-bottom: 16px; }
@@ -85,8 +78,6 @@
     .headshot { flex-basis: auto; width: 104px; height: 104px; }
     .intro h1 { font-size: 34px; }
     .photos.two { grid-template-columns: 1fr; }
-    .job { grid-template-columns: 1fr; }
-    .job .date { text-align: left; }
   }
 </style>
 </head>
@@ -101,14 +92,10 @@
     <div>
       <h1>Trenton Gardner</h1>
       <p>
-        I'm a mechanical engineering student at Colorado State, graduating in 2028. The work I enjoy most
-        is the stuff that ends up as a real part: fixtures, valves, things that come off a mill or a printer
-        and either work or don't.
-      </p>
-      <p>
-        Last summer I was an intern at <strong>ValvTechnologies</strong> in Houston, designing tooling for
-        metal-seated ball valves. This fall I've been in CSU's combustion lab building remotely actuated valves
-        for a rocket engine test stand. Outside of school I'm usually climbing.
+        I grew up in Houston, where living through floods showed me how much depends on infrastructure nobody
+        thinks about until it fails. That's the kind of engineering I want to do long term, on the manufacturing side.
+        While studying mechanical engineering at Colorado State, I've found I'm happiest between the CAD model and
+        the shop floor. Most weekends I'm climbing or skiing on the Colorado Front Range.
       </p>
       <div class="links">
         <a href="mailto:trenton.gardner7@gmail.com">Email</a>
@@ -126,14 +113,10 @@
       <h3>Lapping fixture for trunnion balls</h3>
       <div class="where">ValvTechnologies · Summer 2026</div>
       <p>
-        ValvTechnologies makes zero-leakage metal-seated ball valves, and getting a ball to seal metal-on-metal
-        takes a lot of lapping. On the small bore sizes that was eating up a lot of labor, so I designed a fixture
-        that clamps the ball by its outside diameter. That leaves the whole sphere open, so it can be lapped
-        through a full 360° on automated equipment instead of by hand.
-      </p>
-      <p>
-        Design engineering approved it for implementation, and it's projected to cut lapping labor on small bores
-        by about half. I also worked alongside another intern on the FEA for it.
+        Trunnion-mounted ball valves couldn't go on the autolapper because the geometry got in the way, so the seats
+        were lapped by hand, literally moving the seat back and forth over the ball. I designed a fixture that clamps
+        the ball by its outside diameter, which clears that interference and lets it lap a full 360° on the machine.
+        Design engineering approved it, and it's projected to cut lapping labor on small bores by about half.
       </p>
       <div class="photos two">
         <div class="frame"><!-- <img src="img/lapping-1.jpg" alt=""> -->lapping-1.jpg</div>
@@ -145,20 +128,10 @@
       <h3>Servo-actuated valves for a rocket engine test stand</h3>
       <div class="where">CSU Chemical Energy Conversion Lab · Fall 2026</div>
       <p>
-        The lab is building a stand to study combustion instabilities in liquid bipropellant rocket engines, and
-        nobody wants to be standing next to it when it's pressurized. The intake and vent valves are 2,000 psi,
-        half-inch full-port ball valves, which rules out solenoids. So we drive them with servos.
-      </p>
-      <p>
-        I've been iterating the 3D-printed actuator housings (the first ones were PETG, then I switched to ABS
-        because the fluid can get hot), assembling and wiring the valves, and working on the control board and
-        firmware. The vent fails open and the intake fails closed, so if we lose power the system depressurizes
-        instead of feeding itself.
-      </p>
-      <p>
-        The next thing I want to fix is end-of-travel sensing. Right now limit switches handle it, and they're
-        placed by hand and trip early. I'd rather drive the valve hard, then creep slowly until a current sensor
-        sees it stall. That would find the real stop on every valve without any tuning.
+        At my internship I was around industrial electric actuators. At CSU's combustion lab we're opening and closing
+        2,000 psi ball valves with hobby servos, breadboards, and housings I 3D print. Taking the time to build and
+        troubleshoot our own actuators has taught me way more than bolting on a catalog part would have.
+        And it's pretty cool that parts this simple are what let a real research rocket engine run.
       </p>
       <div class="photos two">
         <div class="frame"><!-- <img src="img/valve-1.jpg" alt=""> -->valve-1.jpg</div>
@@ -170,13 +143,9 @@
       <h3>Machined clock</h3>
       <div class="where">Manufacturing Processes · Spring 2026</div>
       <p>
-        A clock made from aluminum, brass, and steel, machined on a manual mill and lathe. The hard part wasn't any
-        single feature. It was getting everything to line up once it was assembled, which meant actually paying
-        attention to flatness and position on the mating parts instead of just hitting dimensions.
-      </p>
-      <p>
-        Afterward I built a cost model comparing making it by hand vs. on CNC, and found process swaps that could
-        cut labor cost by up to 75%.
+        Before this class I'd never used anything in a shop beyond power tools. This was a solo project in aluminum,
+        brass, and steel, all on a manual mill and lathe, and it was graded hard. I put a ton of effort into getting
+        every part right, and it's still on display at my place because the metal came out looking great.
       </p>
       <div class="photos">
         <div class="frame"><!-- <img src="img/clock.jpg" alt=""> -->clock.jpg</div>
@@ -187,14 +156,10 @@
       <h3>The physics of a climbing dyno</h3>
       <div class="where">Dynamics · Spring 2026</div>
       <p>
-        A dyno is when you jump from one hold to another instead of reaching. I climb a lot, so for my dynamics
-        project I wanted to know what's actually happening mechanically. I modeled the climber as two linked rigid
-        bodies, filmed a real dyno, tracked it frame by frame, and used inverse dynamics to back out the forces
-        and torques.
-      </p>
-      <p>
-        The model matched the motion capture within 3%, which was better than I expected for something that treats
-        a human body as two sticks.
+        I've always said climbing is all in the hips, but I couldn't have told you why. So for my dynamics project
+        I modeled a dyno as two linked rigid bodies, filmed the move, and used inverse dynamics to work out the foot
+        reaction forces and hip torque. The model lined up with the motion capture within 3%, and now I actually
+        understand what my hips are doing.
       </p>
       <div class="photos">
         <div class="frame"><!-- <img src="img/dyno.jpg" alt=""> -->dyno.jpg</div>
@@ -202,37 +167,23 @@
     </article>
   </section>
 
-  <!-- ============ EXPERIENCE ============ -->
-  <section id="experience">
-    <h2>Experience</h2>
-    <div class="job">
-      <b>Undergraduate Research Assistant, CSU Chemical Energy Conversion Lab</b>
-      <span class="date">Sep 2026 – now</span>
-      <span class="what">Valve actuation, Swagelok plumbing, and test stand work for rocket engine research.</span>
-    </div>
-    <div class="job">
-      <b>Mechanical Engineering Intern, ValvTechnologies</b>
-      <span class="date">May – Aug 2026</span>
-      <span class="what">Fixture design, valve calcs, ECNs through PDM, and a few Python and Excel tools to cut repeat work.</span>
-    </div>
-  </section>
 
   <!-- ============ ALPINE CLUB ============ -->
   <section id="alpine" class="alpine">
     <h2>CSU Alpine Club</h2>
     <div class="frame"><!-- <img src="img/alpine-group.jpg" alt="CSU Alpine Club group photo"> -->alpine-group.jpg</div>
     <p>
-      I've been vice president of the Alpine Club since January 2025. I plan and lead our multi-day trips: picking
-      the crag, sorting out driving, gear, and camping, and making the go/no-go call when conditions get sketchy.
-      It's been over 20 trips so far, some with up to 30 people.
+      The Alpine Club has been there for me since freshman year. It's where I really connected with climbing and
+      the people I climb with. As vice president since January 2025, I plan and lead our multi-day trips: 20+ so far,
+      some with up to 30 people, and I handle the planning and the go/no-go calls. The logistics are a headache,
+      but when everyone comes home having had a great time, it's completely worth it.
     </p>
-    <p>Nobody's gotten seriously hurt, and I'd like to keep it that way.</p>
   </section>
 
   <!-- ============ CONTACT ============ -->
   <section id="contact" class="contact">
     <h2>Contact</h2>
-    <p>I'm looking for a 2027 internship or co-op, ideally in Northern Colorado.</p>
+    <p>I'm looking for a 2027 internship or co-op.</p>
     <p>
       <a href="mailto:trenton.gardner7@gmail.com">trenton.gardner7@gmail.com</a> ·
       <a href="https://www.linkedin.com/in/trentongardner/" target="_blank" rel="noopener">LinkedIn</a> ·
