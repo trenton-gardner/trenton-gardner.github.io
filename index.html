@@ -43,13 +43,14 @@
   .links { display: flex; gap: 22px; margin-top: 22px; font-weight: 500; font-size: 16px; }
 
   /* Sections */
-  section { padding: 56px 0; border-top: 1px solid var(--line); }
-  h2 { font-size: 15px; font-weight: 600; color: var(--blue); margin-bottom: 36px; }
+  section { padding: 56px 0; border-top: 1px solid #33435a; }
+  h2 { font-size: 34px; font-weight: 700; letter-spacing: -0.02em; color: var(--text); margin-bottom: 40px; }
+  h2::after { content: ""; display: block; width: 40px; height: 3px; background: var(--blue); margin-top: 14px; border-radius: 2px; }
 
   /* Projects */
   .project { margin-bottom: 84px; }
   .project:last-child { margin-bottom: 0; }
-  .project h3 { font-size: 26px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.25; }
+  .project h3 { font-size: 23px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.25; }
   .project .where { color: var(--muted); font-size: 15px; margin: 4px 0 22px; }
   .project p { margin-bottom: 16px; color: #cdd5df; }
   .photos { display: grid; gap: 12px; margin: 26px 0 0; }
