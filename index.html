@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trenton Gardner</title>
+<meta name="description" content="Trenton Gardner, mechanical engineering student at Colorado State University.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0b0f15;
+    --surface: #131a24;
+    --line: #1e2835;
+    --text: #e4e9f0;
+    --muted: #93a0b2;
+    --blue: #5aa9ff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg); color: var(--text);
+    font-family: Inter, system-ui, -apple-system, sans-serif;
+    font-size: 18px; line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  img { display: block; width: 100%; }
+
+  .page { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+
+  /* Intro */
+  .intro { padding: 110px 0 80px; display: flex; gap: 36px; align-items: flex-start; }
+  .headshot {
+    flex: 0 0 132px; height: 132px; border-radius: 50%; overflow: hidden;
+    background: var(--surface); border: 1px solid var(--line);
+  }
+  .headshot img { height: 100%; object-fit: cover; }
+  .intro h1 { font-size: 40px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 18px; }
+  .intro p { color: var(--muted); margin-bottom: 14px; }
+  .intro p strong { color: var(--text); font-weight: 500; }
+  .links { display: flex; gap: 22px; margin-top: 22px; font-weight: 500; font-size: 16px; }
+
+  /* Sections */
+  section { padding: 56px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 15px; font-weight: 600; color: var(--blue); margin-bottom: 36px; }
+
+  /* Projects */
+  .project { margin-bottom: 84px; }
+  .project:last-child { margin-bottom: 0; }
+  .project h3 { font-size: 26px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.25; }
+  .project .where { color: var(--muted); font-size: 15px; margin: 4px 0 22px; }
+  .project p { margin-bottom: 16px; color: #cdd5df; }
+  .photos { display: grid; gap: 12px; margin: 26px 0 0; }
+  .photos.two { grid-template-columns: 1fr 1fr; }
+
+  /* Empty image frame: remove once you add the real <img> */
+  .frame {
+    aspect-ratio: 16 / 10; border-radius: 6px; overflow: hidden;
+    background: var(--surface); border: 1px solid var(--line);
+    display: flex; align-items: center; justify-content: center;
+    color: #4b5869; font-size: 13px;
+  }
+  .frame img { height: 100%; object-fit: cover; }
+
+  /* Experience */
+  .job { display: grid; grid-template-columns: 1fr auto; gap: 4px 20px; margin-bottom: 26px; }
+  .job:last-child { margin-bottom: 0; }
+  .job b { font-weight: 600; }
+  .job .date { color: var(--muted); font-size: 15px; text-align: right; }
+  .job .what { grid-column: 1 / -1; color: var(--muted); font-size: 16px; }
+
+  /* Alpine */
+  .alpine .frame { aspect-ratio: 3 / 2; margin-bottom: 26px; }
+  .alpine p { color: #cdd5df; margin-bottom: 16px; }
+
+  /* Contact */
+  .contact p { color: #cdd5df; margin-bottom: 10px; }
+  footer { padding: 40px 0 60px; color: #4b5869; font-size: 14px; }
+
+  @media (max-width: 640px) {
+    body { font-size: 17px; }
+    .intro { flex-direction: column; padding-top: 72px; gap: 24px; }
+    .headshot { flex-basis: auto; width: 104px; height: 104px; }
+    .intro h1 { font-size: 34px; }
+    .photos.two { grid-template-columns: 1fr; }
+    .job { grid-template-columns: 1fr; }
+    .job .date { text-align: left; }
+  }
+</style>
+</head>
+<body>
+<main class="page">
+
+  <!-- ============ INTRO ============ -->
+  <header class="intro">
+    <div class="headshot">
+      <!-- <img src="img/headshot.jpg" alt="Trenton Gardner"> -->
+    </div>
+    <div>
+      <h1>Trenton Gardner</h1>
+      <p>
+        I'm a mechanical engineering student at Colorado State, graduating in 2028. The work I enjoy most
+        is the stuff that ends up as a real part: fixtures, valves, things that come off a mill or a printer
+        and either work or don't.
+      </p>
+      <p>
+        Last summer I was an intern at <strong>ValvTechnologies</strong> in Houston, designing tooling for
+        metal-seated ball valves. This fall I've been in CSU's combustion lab building remotely actuated valves
+        for a rocket engine test stand. Outside of school I'm usually climbing.
+      </p>
+      <div class="links">
+        <a href="mailto:trenton.gardner7@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/trentongardner/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="resume.pdf" target="_blank" rel="noopener">Résumé</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <article class="project">
+      <h3>Lapping fixture for trunnion balls</h3>
+      <div class="where">ValvTechnologies · Summer 2026</div>
+      <p>
+        ValvTechnologies makes zero-leakage metal-seated ball valves, and getting a ball to seal metal-on-metal
+        takes a lot of lapping. On the small bore sizes that was eating up a lot of labor, so I designed a fixture
+        that clamps the ball by its outside diameter. That leaves the whole sphere open, so it can be lapped
+        through a full 360° on automated equipment instead of by hand.
+      </p>
+      <p>
+        Design engineering approved it for implementation, and it's projected to cut lapping labor on small bores
+        by about half. I also worked alongside another intern on the FEA for it.
+      </p>
+      <div class="photos two">
+        <div class="frame"><!-- <img src="img/lapping-1.jpg" alt=""> -->lapping-1.jpg</div>
+        <div class="frame"><!-- <img src="img/lapping-2.jpg" alt=""> -->lapping-2.jpg</div>
+      </div>
+    </article>
+
+    <article class="project">
+      <h3>Servo-actuated valves for a rocket engine test stand</h3>
+      <div class="where">CSU Chemical Energy Conversion Lab · Fall 2026</div>
+      <p>
+        The lab is building a stand to study combustion instabilities in liquid bipropellant rocket engines, and
+        nobody wants to be standing next to it when it's pressurized. The intake and vent valves are 2,000 psi,
+        half-inch full-port ball valves, which rules out solenoids. So we drive them with servos.
+      </p>
+      <p>
+        I've been iterating the 3D-printed actuator housings (the first ones were PETG, then I switched to ABS
+        because the fluid can get hot), assembling and wiring the valves, and working on the control board and
+        firmware. The vent fails open and the intake fails closed, so if we lose power the system depressurizes
+        instead of feeding itself.
+      </p>
+      <p>
+        The next thing I want to fix is end-of-travel sensing. Right now limit switches handle it, and they're
+        placed by hand and trip early. I'd rather drive the valve hard, then creep slowly until a current sensor
+        sees it stall. That would find the real stop on every valve without any tuning.
+      </p>
+      <div class="photos two">
+        <div class="frame"><!-- <img src="img/valve-1.jpg" alt=""> -->valve-1.jpg</div>
+        <div class="frame"><!-- <img src="img/valve-2.jpg" alt=""> -->valve-2.jpg</div>
+      </div>
+    </article>
+
+    <article class="project">
+      <h3>Machined clock</h3>
+      <div class="where">Manufacturing Processes · Spring 2026</div>
+      <p>
+        A clock made from aluminum, brass, and steel, machined on a manual mill and lathe. The hard part wasn't any
+        single feature. It was getting everything to line up once it was assembled, which meant actually paying
+        attention to flatness and position on the mating parts instead of just hitting dimensions.
+      </p>
+      <p>
+        Afterward I built a cost model comparing making it by hand vs. on CNC, and found process swaps that could
+        cut labor cost by up to 75%.
+      </p>
+      <div class="photos">
+        <div class="frame"><!-- <img src="img/clock.jpg" alt=""> -->clock.jpg</div>
+      </div>
+    </article>
+
+    <article class="project">
+      <h3>The physics of a climbing dyno</h3>
+      <div class="where">Dynamics · Spring 2026</div>
+      <p>
+        A dyno is when you jump from one hold to another instead of reaching. I climb a lot, so for my dynamics
+        project I wanted to know what's actually happening mechanically. I modeled the climber as two linked rigid
+        bodies, filmed a real dyno, tracked it frame by frame, and used inverse dynamics to back out the forces
+        and torques.
+      </p>
+      <p>
+        The model matched the motion capture within 3%, which was better than I expected for something that treats
+        a human body as two sticks.
+      </p>
+      <div class="photos">
+        <div class="frame"><!-- <img src="img/dyno.jpg" alt=""> -->dyno.jpg</div>
+      </div>
+    </article>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="job">
+      <b>Undergraduate Research Assistant, CSU Chemical Energy Conversion Lab</b>
+      <span class="date">Sep 2026 – now</span>
+      <span class="what">Valve actuation, Swagelok plumbing, and test stand work for rocket engine research.</span>
+    </div>
+    <div class="job">
+      <b>Mechanical Engineering Intern, ValvTechnologies</b>
+      <span class="date">May – Aug 2026</span>
+      <span class="what">Fixture design, valve calcs, ECNs through PDM, and a few Python and Excel tools to cut repeat work.</span>
+    </div>
+  </section>
+
+  <!-- ============ ALPINE CLUB ============ -->
+  <section id="alpine" class="alpine">
+    <h2>CSU Alpine Club</h2>
+    <div class="frame"><!-- <img src="img/alpine-group.jpg" alt="CSU Alpine Club group photo"> -->alpine-group.jpg</div>
+    <p>
+      I've been vice president of the Alpine Club since January 2025. I plan and lead our multi-day trips: picking
+      the crag, sorting out driving, gear, and camping, and making the go/no-go call when conditions get sketchy.
+      It's been over 20 trips so far, some with up to 30 people.
+    </p>
+    <p>Nobody's gotten seriously hurt, and I'd like to keep it that way.</p>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>I'm looking for a 2027 internship or co-op, ideally in Northern Colorado.</p>
+    <p>
+      <a href="mailto:trenton.gardner7@gmail.com">trenton.gardner7@gmail.com</a> ·
+      <a href="https://www.linkedin.com/in/trentongardner/" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="resume.pdf" target="_blank" rel="noopener">Résumé</a>
+    </p>
+  </section>
+
+  <footer>Trenton Gardner, 2026</footer>
+</main>
+</body>
+</html>
