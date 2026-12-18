@@ -59,6 +59,9 @@
 
   .shot { border-radius: 6px; border: 1px solid var(--line); height: auto; }
 
+  .photos.pair { grid-template-columns: 1.6fr 1fr; }
+  .shot.fill { height: 340px; object-fit: cover; }
+
   /* Empty image frame: remove once you add the real <img> */
   .frame {
     aspect-ratio: 16 / 10; border-radius: 6px; overflow: hidden;
@@ -82,6 +85,8 @@
     .headshot { flex: none; width: 100%; max-width: 280px; aspect-ratio: 4 / 5; min-height: 0; }
     .intro h1 { font-size: 34px; }
     .photos.two { grid-template-columns: 1fr; }
+    .photos.pair { grid-template-columns: 1fr; }
+    .shot.fill { height: auto; }
   }
 </style>
 </head>
@@ -132,11 +137,11 @@
       <h3>Servo-actuated valves for a rocket engine test stand</h3>
       <div class="where">CSU Chemical Energy Conversion Lab · Fall 2026</div>
       <p>
-        At my internship I was around industrial valve actuators. At CSU's combustion lab we're opening and closing 2,000 psi ball valves with servo motors, control boards, and 3D printed housings. Taking the time to build and troubleshoot our own actuators has taught me way more than buying an off-the-shelf actuator would have. I think it's pretty cool that servos and a few circuit boards are what let a real research rocket engine run.
+        At my internship I was around industrial valve actuators. At CSU's combustion lab we opened and closed 2,000 psi ball valves with servo motors, control boards, and 3D printed housings. Taking the time to build and troubleshoot our own actuators taught me way more than buying an off-the-shelf actuator would have. I think it's pretty cool that servos and a few circuit boards are what let a real research rocket engine run.
       </p>
-      <div class="photos two">
-        <div class="frame"><!-- <img src="img/valve-1.jpg" alt=""> -->valve-1.jpg</div>
-        <div class="frame"><!-- <img src="img/valve-2.jpg" alt=""> -->valve-2.jpg</div>
+      <div class="photos pair">
+        <img class="shot fill" src="img/valve-1.jpg" alt="Rocket engine test stand trailer at the test site" loading="lazy">
+        <img class="shot fill" src="img/valve-2.jpg" alt="3D printed servo valve housing being tested with a clamp meter" loading="lazy">
       </div>
     </article>
 
